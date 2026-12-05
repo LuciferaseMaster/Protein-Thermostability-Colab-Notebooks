@@ -3,7 +3,9 @@
 ### Heatmap visualization
 
 The heat-map visualization was introduced in the ThermoMPNN paper and is very convenient to spot tendencies, potential important sites for the follow-up and is very useful to immediately see method biases and artifacts.
-Given that mutation-thermostability-prediction methods are still in the eraly stage of their development, individual prediction are relatively (and often absolutely) useless and it is very important to have a full landscape output of any such computational method, "to see a forest behind the trees".
+Given that the field of mutation thermostability prediction methods is still in the early stage of development, individual prediction are relatively (and often absolutely) useless and it is very important to have a full landscape output from any such computational method, "to see a forest behind the trees".
+
+![landscape heatmap](/images/1EY0_ThermoMPMM_landscape_heatmap_EDRKHQNTSGACVILMFYWP.png)
 
 Unfortunately, most later papers and their online servers do not provide an easy way to get a full landscape raw data and do not have such convenient visualizations. This github repository aims to change it and this folder focuses on the heat-map visualization part when the raw data is already available in a universal ThermoMPNN-style CSV format.
 
