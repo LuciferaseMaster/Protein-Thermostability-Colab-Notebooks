@@ -1,9 +1,21 @@
 # Conversion of Thermostability landscape CSV data files into heatmap PDF visualizations
 ## How this is done in the main Custom Google colab notebook and in a reduced form in export sections of method-specific notebooks
+### Heatmap visualization
+
+The heat-map visualization was introduced in the ThermoMPNN paper and is very convenient to spot tendencies, potential important sites for the follow-up and is very useful to immediately see method biases and artifacts.
+Given that mutation-thermostability-prediction methods are still in the eraly stage of their development, individual prediction are relatively (and often absolutely) useless and it is very important to have a full landscape output of any such computational method, "to see a forest behind the trees".
+
+Unfortunately, most later papers and their online servers do not provide an easy way to get a full landscape raw data and do not have such convenient visualizations. This github repository aims to change it and this folder focuses on the heat-map visualization part when the raw data is already available in a universal ThermoMPNN-style CSV format.
+
+The overall output is slightly improved by changing the amino acid order from QENHDRKTSAGMCLVIWYFP to EDRKHQNTSGACMLIVWYFP, adding the wild-type (parent) sequence string and single-letter WT amino acid marks in the heatmap.
+
+Further, I have added an option to add secondary structure and 
 
 
 
+### Reference values for Relative Surface Accessibility (RSA) of amino acids in the protein structure
 
+Text....
 
 | Amino acid | DSSP reference SASA (Å²) | FreeSASA ProtOr reference SASA (Å²) | DSSP difference (%) |
 |:----------:|------------------------:|----------------------------------:|--------------------:|
