@@ -29,61 +29,34 @@ Ala–X–Ala peptide structures. DSSP values were calculated using mkdssp 4.6.1
 FreeSASA values are the bundled ProtOr references from
 [FreeSASA 2.1.2](https://github.com/mittinatten/freesasa/blob/2.1.2/src/classifier_protor.c).
 
-| Amino acid | DSSP reference SASA (Å²) | FreeSASA ProtOr reference SASA (Å²) | DSSP difference (%) |
-|:----------:|------------------------:|----------------------------------:|--------------------:|
-| A | 104.7 | 108.76 | −3.7 |
-| R | 244.2 | 238.17 | +2.5 |
-| N | 154.0 | 145.01 | +6.2 |
-| D | 152.7 | 142.76 | +7.0 |
-| C | 130.6 | 132.20 | −1.2 |
-| Q | 188.4 | 178.83 | +5.4 |
-| E | 190.3 | 174.18 | +9.3 |
-| G | 81.1 | 81.09 | ≈0.0 |
-| H | 184.0 | 182.97 | +0.6 |
-| I | 167.9 | 175.73 | −4.5 |
-| L | 171.6 | 179.56 | −4.4 |
-| K | 204.8 | 204.98 | −0.1 |
-| M | 186.2 | 193.10 | −3.6 |
-| F | 196.6 | 199.88 | −1.6 |
-| P | 132.8 | 137.21 | −3.2 |
-| S | 122.6 | 118.34 | +3.6 |
-| T | 145.2 | 140.60 | +3.3 |
-| W | 249.3 | 249.19 | ≈0.0 |
-| Y | 222.6 | 214.19 | +3.9 |
-| V | 144.7 | 151.97 | −4.8 |
-
-Percentage difference = 100 × (DSSP − FreeSASA) / FreeSASA.
-The mean absolute percentage difference across the 20 amino acids is 3.4%.
-
-These are fixed-conformation reference areas, not Tien/Wilke conformational
-maxima. Each reference set should be used with its matching SASA calculation.
-
 ### Comparison of Maximum Solvent-Accessible Surface Area (ASAmax) Reference Values for the 20 Standard Amino Acids (Å²)
 
-| Amino acid | Sander–Rost | Miller | Wilke/Tien | Ahmad | FreeSASA ProtOr | DSSP Ala–X–Ala |
-|:--|--:|--:|--:|--:|--:|--:|
-| Alanine (A) | 106 | 113 | 129 | 110.2 | 108.76 | 104.7 |
-| Arginine (R) | 248 | 241 | 274 | 229.0 | 238.17 | 244.2 |
-| Asparagine (N) | 157 | 158 | 195 | 146.4 | 145.01 | 154.0 |
-| Aspartate (D) | 163 | 151 | 193 | 144.1 | 142.76 | 152.7 |
-| Cysteine (C) | 135 | 140 | 167 | 140.4 | 132.20 | 130.6 |
-| Glutamine (Q) | 198 | 189 | 225 | 178.6 | 178.83 | 188.4 |
-| Glutamate (E) | 194 | 183 | 223 | 174.7 | 174.18 | 190.3 |
-| Glycine (G) | 84 | 85 | 104 | 78.7 | 81.09 | 81.1 |
-| Histidine (H) | 184 | 194 | 224 | 181.9 | 182.97 | 184.0 |
-| Isoleucine (I) | 169 | 182 | 197 | 183.1 | 175.73 | 167.9 |
-| Leucine (L) | 164 | 180 | 201 | 164.0 | 179.56 | 171.6 |
-| Lysine (K) | 205 | 211 | 236 | 205.7 | 204.98 | 204.8 |
-| Methionine (M) | 188 | 204 | 224 | 200.1 | 193.10 | 186.2 |
-| Phenylalanine (F) | 197 | 218 | 240 | 200.7 | 199.88 | 196.6 |
-| Proline (P) | 136 | 143 | 159 | 141.9 | 137.21 | 132.8 |
-| Serine (S) | 130 | 122 | 155 | 117.2 | 118.34 | 122.6 |
-| Threonine (T) | 142 | 146 | 172 | 138.7 | 140.60 | 145.2 |
-| Tryptophan (W) | 227 | 259 | 285 | 240.5 | 249.19 | 249.3 |
-| Tyrosine (Y) | 222 | 229 | 263 | 213.7 | 214.19 | 222.6 |
-| Valine (V) | 142 | 160 | 174 | 153.7 | 151.97 | 144.7 |
+| Amino acid | Sander–Rost | Miller | Wilke/Tien | Ahmad | *FreeSASA ProtOr* | *DSSP Ala–X–Ala* | *DSSP difference (%)*|
+|:--|--:|--:|--:|--:|--:|--:|--:|
+| Alanine (A) | 106 | 113 | 129 | 110.2 | 108.76 | 104.7 | -3.7 |
+| Arginine (R) | 248 | 241 | 274 | 229.0 | 238.17 | 244.2 | +2.5 |
+| Asparagine (N) | 157 | 158 | 195 | 146.4 | 145.01 | 154.0 | +6.2 |
+| Aspartate (D) | 163 | 151 | 193 | 144.1 | 142.76 | 152.7 | +7.0 |
+| Cysteine (C) | 135 | 140 | 167 | 140.4 | 132.20 | 130.6 | -1.2 |
+| Glutamine (Q) | 198 | 189 | 225 | 178.6 | 178.83 | 188.4 | +5.4 |
+| Glutamate (E) | 194 | 183 | 223 | 174.7 | 174.18 | 190.3 | +9.3 |
+| Glycine (G) | 84 | 85 | 104 | 78.7 | 81.09 | 81.1 | 0.0 |
+| Histidine (H) | 184 | 194 | 224 | 181.9 | 182.97 | 184.0 | +0.6 |
+| Isoleucine (I) | 169 | 182 | 197 | 183.1 | 175.73 | 167.9 | -4.5 |
+| Leucine (L) | 164 | 180 | 201 | 164.0 | 179.56 | 171.6 | -4.4 |
+| Lysine (K) | 205 | 211 | 236 | 205.7 | 204.98 | 204.8 | -0.1 |
+| Methionine (M) | 188 | 204 | 224 | 200.1 | 193.10 | 186.2 | -3.6 |
+| Phenylalanine (F) | 197 | 218 | 240 | 200.7 | 199.88 | 196.6 | -1.6 |
+| Proline (P) | 136 | 143 | 159 | 141.9 | 137.21 | 132.8 | -3.2 |
+| Serine (S) | 130 | 122 | 155 | 117.2 | 118.34 | 122.6 | +3.6 |
+| Threonine (T) | 142 | 146 | 172 | 138.7 | 140.60 | 145.2 | +3.3 |
+| Tryptophan (W) | 227 | 259 | 285 | 240.5 | 249.19 | 249.3 | 0.0 |
+| Tyrosine (Y) | 222 | 229 | 263 | 213.7 | 214.19 | 222.6 | +3.9 |
+| Valine (V) | 142 | 160 | 174 | 153.7 | 151.97 | 144.7 | -4.8 |
 
-All numerical values are in Å². The published normalization values follow Biopython's reference tables, and the FreeSASA values follow its ProtOr source implementation. The DSSP Ala–X–Ala column is calculated using the same structural references as in FreeSASA, using the DSSP workflow.
+
+All numerical values are in Å². The published normalization values follow Biopython's reference tables, and the FreeSASA values follow its ProtOr source implementation. The DSSP Ala–X–Ala column is calculated using the same structural references as in FreeSASA, using the DSSP workflow. Percentage difference = 100 × (DSSP − FreeSASA) / FreeSASA.
+The mean absolute percentage difference across the 20 amino acids is 3.4%. Each reference set should be used with its matching SASA calculation.
 
 | Reference | Basis | Main characteristic |
 |:--|:--|:--|
