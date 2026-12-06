@@ -67,11 +67,12 @@ The mean absolute percentage difference across the 20 amino acids is 3.4%. Each 
 | **FreeSASA ProtOr (2016)** | Extended Ala-X-Ala tripeptides calculated using FreeSASA's ProtOr atomic radii | Consistent with FreeSASA's default SASA parameterization |
 | **DSSP Ala-X-Ala (2026, calculated)** | The same fixed extended Ala-X-Ala tripeptide models used for the FreeSASA reference comparison, analyzed with mkdssp 4.6.1 | Custom reference values using DSSP's own SASA calculation |
 
-#### References for the reference datasets
+#### References for the reference datasets and software
 
 1) Rost, B., & Sander, C. (1994). Conservation and prediction of solvent accessibility in protein families. Proteins: Structure, Function, and Genetics, 20(3), 216–226. https://doi.org/10.1002/prot.340200303
 2) Miller, S., Janin, J., Lesk, A. M., & Chothia, C. (1987). Interior and surface of monomeric proteins. Journal of Molecular Biology, 196(3), 641–656. https://doi.org/10.1016/0022-2836(87)90038-6
 3) Ahmad, S., Gromiha, M. M., & Sarai, A. (2003). Real value prediction of solvent accessibility from amino acid sequence. Proteins: Structure, Function, and Genetics, 50(4), 629–635. https://doi.org/10.1002/prot.10328
 4) Tien, M. Z., Meyer, A. G., Sydykova, D. K., Spielman, S. J., & Wilke, C. O. (2013). Maximum allowed solvent accessibilites of residues in proteins. PLOS ONE, 8(11), e80635. https://doi.org/10.1371/journal.pone.0080635
 5) Mitternacht, S. (2016). FreeSASA: An open source C library for solvent accessible surface area calculations. F1000Research, 5, 189. https://doi.org/10.12688/f1000research.7931.1
+6) Hekkelman, M. L., Salmoral, D. Á., Perrakis, A., & Joosten, R. P. (2025). DSSP 4: FAIR annotation of protein secondary structure. Protein science, 34(8), e70208. https://doi.org/10.1002/pro.70208
 
