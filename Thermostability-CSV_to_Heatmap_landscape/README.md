@@ -19,17 +19,12 @@ This folder will contain two notebooks:
 
 These notebooks will generate the annotation data (CSV file) for the provided protein structure file for further use and have an option to add this information into the protein structure file itself as appropriate mmCIF column data.
 
-By default, the notebook uses DSSP for the secondary structure annotation but uses FreeSASA (rather than DSSP itself) to calculate solvent accessibility of amino acid residues since this tool provides more versatile custom options. To assign residue solvent accessibility, usually you would look at both the absolute solvent accessible surface area (SASA) and the relative one (RSA). Calculation of RSA requires reference standards and here I use the standards from FreeSASA: accessibility in a context of fixed Ala-X-Ala tripeptides which is generally a good compromise. FreeSASA has a reference dataset available in its distribution package: it is used for the SASA values calculated by FreeSASA which uses the ProtOr set of atom radii ([Tsai et al, 1999](https://doi.org/10.1006/jmbi.1999.2829)). DSSP uses a slightly different set of atom radii in its calculations, so the reference values for its SASA values were recalculated based on the same structural input and are available in the Table below, compared to the reference set from FreeSASA.
-
 
 ### Reference values for Relative Surface Accessibility (RSA) of amino acids in the protein structure
 
-Both reference sets describe the central residue in the same fixed, extended
-Ala–X–Ala peptide structures. DSSP values were calculated using mkdssp 4.6.1;
-FreeSASA values are the bundled ProtOr references from
-[FreeSASA 2.1.2](https://github.com/mittinatten/freesasa/blob/2.1.2/src/classifier_protor.c).
+By default, the notebook uses DSSP for the secondary structure annotation but uses FreeSASA (rather than DSSP itself) to calculate solvent accessibility of amino acid residues since this tool provides more versatile custom options. To assign residue solvent accessibility, usually you would look at both the absolute solvent accessible surface area (SASA) and the relative one (RSA). Calculation of RSA requires reference standards and here I use the standards from FreeSASA: accessibility in a context of fixed Ala-X-Ala tripeptides which is generally a good compromise. FreeSASA has a reference dataset available in its distribution package: it is used for the SASA values calculated by FreeSASA which uses the ProtOr set of atom radii ([Tsai et al, 1999](https://doi.org/10.1006/jmbi.1999.2829)). DSSP uses a slightly different set of atom radii in its calculations, so the reference values for its SASA values were recalculated based on the same structural input and are available in the Table below, compared to the reference set from FreeSASA. Both reference sets describe the central residue in the same fixed, extended Ala–X–Ala peptide structures. DSSP values were calculated using mkdssp 4.6.1; FreeSASA values are the bundled ProtOr references from [FreeSASA 2.1.2](https://github.com/mittinatten/freesasa/blob/2.1.2/src/classifier_protor.c).
 
-### Comparison of Maximum Solvent-Accessible Surface Area (ASAmax) Reference Values for the 20 Standard Amino Acids (Å²)
+#### Comparison of Maximum Solvent-Accessible Surface Area (ASAmax) Reference Values for the 20 Standard Amino Acids (Å²)
 
 | Amino acid | Sander–Rost | Miller | Wilke/Tien | Ahmad | *FreeSASA ProtOr* | *DSSP Ala–X–Ala* | *DSSP difference (%)*|
 |:--|--:|--:|--:|--:|--:|--:|--:|
