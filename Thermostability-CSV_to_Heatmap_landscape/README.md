@@ -37,8 +37,8 @@ By default, the notebook uses DSSP for the secondary structure annotation but us
 | Glutamate (E) | 194 | 183 | 223 | 174.7 | 174.18 | 190.3 | +9.3 |
 | Glycine (G) | 84 | 85 | 104 | 78.7 | 81.09 | 81.1 | 0.0 |
 | Histidine (H) | 184 | 194 | 224 | 181.9 | 182.97 | 184.0 | +0.6 |
-| Isoleucine (I) | 169 | 182 | 197 | 183.1 | 175.73 | 167.9 | -4.5 |
-| Leucine (L) | 164 | 180 | 201 | 164.0 | 179.56 | 171.6 | -4.4 |
+| Isoleucine (I) | 169 | 182 | 197 | 185 | 175.73 | 167.9 | -4.5 |
+| Leucine (L) | 164 | 180 | 201 | 183.1 | 179.56 | 171.6 | -4.4 |
 | Lysine (K) | 205 | 211 | 236 | 205.7 | 204.98 | 204.8 | -0.1 |
 | Methionine (M) | 188 | 204 | 224 | 200.1 | 193.10 | 186.2 | -3.6 |
 | Phenylalanine (F) | 197 | 218 | 240 | 200.7 | 199.88 | 196.6 | -1.6 |
@@ -50,7 +50,7 @@ By default, the notebook uses DSSP for the secondary structure annotation but us
 | Valine (V) | 142 | 160 | 174 | 153.7 | 151.97 | 144.7 | -4.8 |
 
 
-All numerical values are in Å². The published normalization values follow Biopython's reference tables, and the FreeSASA values follow its ProtOr source implementation. The DSSP Ala–X–Ala column is calculated using the same structural references as in FreeSASA, using the DSSP workflow. Percentage difference = 100 × (DSSP − FreeSASA) / FreeSASA.
+All numerical values are in Å². The published normalization values follow Biopython's reference tables, except for the following corection: Biopython's Ahmad table gives Ile = 183.1 and Leu = 164.0 Å², whereas Ahmad's published ASAView table and the ProTherm documentation give Ile = 185.0 and Leu = 183.1 Å². FreeSASA values follow its ProtOr source implementation. The DSSP Ala–X–Ala column is calculated using the same structural references as in FreeSASA, using the DSSP workflow. Percentage difference = 100 × (DSSP − FreeSASA) / FreeSASA.
 The mean absolute percentage difference across the 20 amino acids is 3.4%. Each reference set should be used with its matching SASA calculation.
 
 | Reference | Basis | Main characteristic |
