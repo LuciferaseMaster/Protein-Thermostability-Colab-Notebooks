@@ -57,3 +57,48 @@ The mean absolute percentage difference across the 20 amino acids is 3.4%.
 
 These are fixed-conformation reference areas, not Tien/Wilke conformational
 maxima. Each reference set should be used with its matching SASA calculation.
+
+### Comparison of Maximum Solvent-Accessible Surface Area (ASAmax) Reference Values for the 20 Standard Amino Acids (Å²)
+
+| Amino acid | Sander–Rost | Miller | Wilke/Tien | Ahmad | FreeSASA ProtOr | DSSP Ala–X–Ala |
+|:--|--:|--:|--:|--:|--:|--:|
+| Alanine (A) | 106 | 113 | 129 | 110.2 | 108.76 | 104.7 |
+| Arginine (R) | 248 | 241 | 274 | 229.0 | 238.17 | 244.2 |
+| Asparagine (N) | 157 | 158 | 195 | 146.4 | 145.01 | 154.0 |
+| Aspartate (D) | 163 | 151 | 193 | 144.1 | 142.76 | 152.7 |
+| Cysteine (C) | 135 | 140 | 167 | 140.4 | 132.20 | 130.6 |
+| Glutamine (Q) | 198 | 189 | 225 | 178.6 | 178.83 | 188.4 |
+| Glutamate (E) | 194 | 183 | 223 | 174.7 | 174.18 | 190.3 |
+| Glycine (G) | 84 | 85 | 104 | 78.7 | 81.09 | 81.1 |
+| Histidine (H) | 184 | 194 | 224 | 181.9 | 182.97 | 184.0 |
+| Isoleucine (I) | 169 | 182 | 197 | 183.1 | 175.73 | 167.9 |
+| Leucine (L) | 164 | 180 | 201 | 164.0 | 179.56 | 171.6 |
+| Lysine (K) | 205 | 211 | 236 | 205.7 | 204.98 | 204.8 |
+| Methionine (M) | 188 | 204 | 224 | 200.1 | 193.10 | 186.2 |
+| Phenylalanine (F) | 197 | 218 | 240 | 200.7 | 199.88 | 196.6 |
+| Proline (P) | 136 | 143 | 159 | 141.9 | 137.21 | 132.8 |
+| Serine (S) | 130 | 122 | 155 | 117.2 | 118.34 | 122.6 |
+| Threonine (T) | 142 | 146 | 172 | 138.7 | 140.60 | 145.2 |
+| Tryptophan (W) | 227 | 259 | 285 | 240.5 | 249.19 | 249.3 |
+| Tyrosine (Y) | 222 | 229 | 263 | 213.7 | 214.19 | 222.6 |
+| Valine (V) | 142 | 160 | 174 | 153.7 | 151.97 | 144.7 |
+
+All numerical values are in Å². The published normalization values follow Biopython's reference tables, and the FreeSASA values follow its ProtOr source implementation. The DSSP Ala–X–Ala column is calculated using the same structural references as in FreeSASA, using the DSSP workflow.
+
+| Reference | Basis | Main characteristic |
+|:--|:--|:--|
+| **Sander–Rost (1994)** | Historical residue-specific reference areas used for DSSP normalization | Widely used for older DSSP-based comparisons |
+| **Miller (1987)** | Gly-X-Gly tripeptides in extended conformations | Classical structural reference |
+| **Wilke/Tien (2013)** | Gly-X-Gly tripeptides sampled over allowed backbone conformations and side-chain rotamers, checked against experimental structures | Larger, more realistic upper bounds |
+| **Ahmad (2003)** | Extended Ala-X-Ala tripeptides | Generally smaller reference areas, especially for several bulky residues |
+| **FreeSASA ProtOr (2016)** | Extended Ala-X-Ala tripeptides calculated using FreeSASA's ProtOr atomic radii | Consistent with FreeSASA's default SASA parameterization |
+| **DSSP Ala-X-Ala (2026, calculated)** | The same fixed extended Ala-X-Ala tripeptide models used for the FreeSASA reference comparison, analyzed with mkdssp 4.6.1 | Custom reference values using DSSP's own SASA calculation |
+
+#### References for the reference datasets
+
+1) Rost, B., & Sander, C. (1994). Conservation and prediction of solvent accessibility in protein families. Proteins: Structure, Function, and Genetics, 20(3), 216–226. https://doi.org/10.1002/prot.340200303
+2) Miller, S., Janin, J., Lesk, A. M., & Chothia, C. (1987). Interior and surface of monomeric proteins. Journal of Molecular Biology, 196(3), 641–656. https://doi.org/10.1016/0022-2836(87)90038-6
+3) Ahmad, S., Gromiha, M. M., & Sarai, A. (2003). Real value prediction of solvent accessibility from amino acid sequence. Proteins: Structure, Function, and Genetics, 50(4), 629–635. https://doi.org/10.1002/prot.10328
+4) Tien, M. Z., Meyer, A. G., Sydykova, D. K., Spielman, S. J., & Wilke, C. O. (2013). Maximum allowed solvent accessibilites of residues in proteins. PLOS ONE, 8(11), e80635. https://doi.org/10.1371/journal.pone.0080635
+5) Mitternacht, S. (2016). FreeSASA: An open source C library for solvent accessible surface area calculations. F1000Research, 5, 189. https://doi.org/10.12688/f1000research.7931.1
+
