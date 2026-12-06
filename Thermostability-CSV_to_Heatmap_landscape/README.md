@@ -20,7 +20,10 @@ By default, the notebook uses DSSP for the secondary structure annotation but us
 
 ### Reference values for Relative Surface Accessibility (RSA) of amino acids in the protein structure
 
-Text....
+Both reference sets describe the central residue in the same fixed, extended
+Ala–X–Ala peptide structures. DSSP values were calculated using mkdssp 4.6.1;
+FreeSASA values are the bundled ProtOr references from
+[FreeSASA 2.1.2](https://github.com/mittinatten/freesasa/blob/2.1.2/src/classifier_protor.c).
 
 | Amino acid | DSSP reference SASA (Å²) | FreeSASA ProtOr reference SASA (Å²) | DSSP difference (%) |
 |:----------:|------------------------:|----------------------------------:|--------------------:|
@@ -44,11 +47,6 @@ Text....
 | W | 249.3 | 249.19 | ≈0.0 |
 | Y | 222.6 | 214.19 | +3.9 |
 | V | 144.7 | 151.97 | −4.8 |
-
-Both reference sets describe the central residue in the same fixed, extended
-Ala–X–Ala peptide structures. DSSP values were calculated using mkdssp 4.6.1;
-FreeSASA values are the bundled ProtOr references from
-[FreeSASA 2.1.2](https://github.com/mittinatten/freesasa/blob/2.1.2/src/classifier_protor.c).
 
 Percentage difference = 100 × (DSSP − FreeSASA) / FreeSASA.
 The mean absolute percentage difference across the 20 amino acids is 3.4%.
